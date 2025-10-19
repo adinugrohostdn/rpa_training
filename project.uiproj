@@ -1,0 +1,6 @@
+{
+  "Name": "RPA_Training",
+  "ProjectType": "Process",
+  "Description": "Blank Template",
+  "MainFile": "Main.xaml"
+}
